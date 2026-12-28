@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="R3NQ25bBE0eltjMf2NspbQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/index.html" DesignTimeRectangle="2098, 578, 96, 96" DesignTimeScaleFactor="2" ElementType="Button" FullSelectorArgument="&lt;webctrl aria-label='Next month' tag='BUTTON' /&gt;" Guid="0ce51a68-0988-4e8e-bfae-bc0fbcbb3a48" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com | Official site | The best hotels, flights, car rentals &amp;amp; accommodations' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d84c8cca52336bdeffb01cd710a062a9.png" xmlns="">0GT827wdytEGQQ1MT2MPEEg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click Check In Date",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "BHxHUsYtFUG-HK8N59uf7A",
+  "Reference": "ccD7r_k8NkOXDJni3b0WrQ/BHxHUsYtFUG-HK8N59uf7A",
+  "ParentRef": "ccD7r_k8NkOXDJni3b0WrQ/NGRPSo3PBEqiARAOIuLDDw",
+  "Created": "2026-12-27T18:56:13.3751903Z",
+  "Updated": "2026-12-27T18:56:13.3751903Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

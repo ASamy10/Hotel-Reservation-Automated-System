@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sign in or register",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "j-Em6OaV6Eyi-ULid-b6MQ",
+  "Reference": "ccD7r_k8NkOXDJni3b0WrQ/j-Em6OaV6Eyi-ULid-b6MQ",
+  "ParentRef": "ccD7r_k8NkOXDJni3b0WrQ/NGRPSo3PBEqiARAOIuLDDw",
+  "Created": "2026-12-28T00:22:02.8208958Z",
+  "Updated": "2026-12-28T00:22:02.8208958Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

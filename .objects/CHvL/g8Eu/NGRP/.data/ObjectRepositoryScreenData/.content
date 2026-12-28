@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="OYFH0E0BHkquKVVwg-2FgQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-13, -13, 2586, 1530" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAHYcAAB2HAY/l8WUAAACJSURBVDhPY2BgYGAQCZn5n8G0gSQM1kOuZlRDsEiQhJE5E5af+L/n1F04BvEJuhCZ8+fPX6wYQxMhA9D5IJdgaCTGAJA3QHyHjAWYGvEZgI4xNJFqAMkugPFBfgfxyQ4DmAGgsADxQVEqPe0KGOM1AB3DXADTTJIByM4n6AKyMIYACZiizATLzgCArym7xJYpewAAAABJRU5ErkJggg==" Selector="&lt;html app='chrome.exe' title='Booking.com | Official site | The best hotels, flights, car rentals &amp;amp; accommodations' /&gt;" Title="Booking.com | Official site | The best hotels, flights, car rentals &amp; accommodations" Url="https://www.booking.com/index.html?label=mkt123sc-f66ac885-bb51-4b79-ac60-14e7bcceae1a&amp;sid=9f78f5adbb33d2ffc0bd6af419eafd88&amp;aid=304142" Version="V1">
+      <imageRef attrName="InformativeScreenshot" originalValue="0f2c3596a13b96075293a5c9db3e416f.jpg" xmlns="">0OH9Ds5jQvkWhvmTkBm8crQ</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

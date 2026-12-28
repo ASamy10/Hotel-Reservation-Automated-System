@@ -1,0 +1,22 @@
+#format 2
+Framework/KillAllProcesses.xaml|639268034160000000
+Framework/InitAllApplications.xaml|639268034160000000
+Framework/CloseAllApplications.xaml|639268034160000000
+Framework/RetryCurrentTransaction.xaml|639268034160000000
+Framework/TakeScreenshot.xaml|639268034160000000
+Framework/Process.xaml|639339800564683647
+Framework/GetTransactionData.xaml|639339965276103292
+Framework/InitAllSettings.xaml|639268034160000000
+Framework/SearchHotel.xaml|639340145525760414
+Main.xaml|639340139848844608
+Framework/SetTransactionStatus.xaml|639268034160000000
+Framework/CloseAllApplications.xaml|639268034160000000
+Framework/KillAllProcesses.xaml|639268034160000000
+Framework/InitAllApplications.xaml|639268034160000000
+Framework/RetryCurrentTransaction.xaml|639268034160000000
+Framework/TakeScreenshot.xaml|639268034160000000
+Framework/InitAllSettings.xaml|639268034160000000
+Framework/SetTransactionStatus.xaml|639268034160000000
+Framework/Process.xaml|639340588550852146
+Framework/GetTransactionData.xaml|639339965276103292
+Framework/SearchHotel.xaml|639340588114676300

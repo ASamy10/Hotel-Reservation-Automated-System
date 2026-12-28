@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Select occupancy",
+  "Type": "Element",
+  "Id": "l4wZds4MgEm_ikNUJZVgSg",
+  "Reference": "ccD7r_k8NkOXDJni3b0WrQ/l4wZds4MgEm_ikNUJZVgSg",
+  "ParentRef": "ccD7r_k8NkOXDJni3b0WrQ/NGRPSo3PBEqiARAOIuLDDw",
+  "Created": "2026-12-27T19:01:31.4624657Z",
+  "Updated": "2026-12-27T19:01:31.4624657Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

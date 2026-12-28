@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7TjGKYKn3U6mFFGR_joHdQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com" DesignTimeRectangle="1760, 1122, 80, 80" DesignTimeScaleFactor="2" ElementType="Button" FuzzySelectorArgument="&lt;webctrl type='button' tabindex='-1' tag='BUTTON' class='de576f5064 b46cd7aad7 e26a59bb37 c295306d66 c7a901b0e7 c857f39cb2 e7f2b1a356' aaname='' /&gt;" Guid="3aaa2eeb-e0b2-40ff-9e86-b68fbd8f82ea" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com | Official site | The best hotels, flights, car rentals &amp;amp; accommodations' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1438, 1143, 87, 37" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Rooms' tag='LABEL' type='' class='a8fad2fc39' check:innerText='Rooms' /&gt;" Guid="cc07f0ea-d272-4489-b41d-4b823e16d9dc" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="cd7ad9938984a45e07e9bbd70590c3d9.png" xmlns="">09LJ6DHKTYkKDzIwz5VgS6w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

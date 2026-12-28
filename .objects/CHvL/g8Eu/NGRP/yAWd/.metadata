@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sign in, save money",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "yAWdSAHDs0alEq4LJhTneQ",
+  "Reference": "ccD7r_k8NkOXDJni3b0WrQ/yAWdSAHDs0alEq4LJhTneQ",
+  "ParentRef": "ccD7r_k8NkOXDJni3b0WrQ/NGRPSo3PBEqiARAOIuLDDw",
+  "Created": "2026-12-28T00:28:30.6685121Z",
+  "Updated": "2026-12-28T00:28:30.6685121Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

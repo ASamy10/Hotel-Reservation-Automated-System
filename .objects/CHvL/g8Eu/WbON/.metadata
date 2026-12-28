@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Booking.com Hotels in Istanbul. Book you",
+  "Type": "Screen",
+  "Id": "WbONS9qKHkKb7dUvJvYnqQ",
+  "Reference": "ccD7r_k8NkOXDJni3b0WrQ/WbONS9qKHkKb7dUvJvYnqQ",
+  "ParentRef": "ccD7r_k8NkOXDJni3b0WrQ/g8EuECOtG063AnZi3XLsGg",
+  "Created": "2026-12-28T13:02:02.5672271Z",
+  "Updated": "2026-12-28T13:02:02.5672271Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

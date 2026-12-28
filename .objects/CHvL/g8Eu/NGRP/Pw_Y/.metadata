@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Enter destination(1)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "Pw_Y0VvsZUK7BD2cTT7P1w",
+  "Reference": "ccD7r_k8NkOXDJni3b0WrQ/Pw_Y0VvsZUK7BD2cTT7P1w",
+  "ParentRef": "ccD7r_k8NkOXDJni3b0WrQ/NGRPSo3PBEqiARAOIuLDDw",
+  "Created": "2026-12-27T23:41:10.9604913Z",
+  "Updated": "2026-12-27T23:41:10.9604913Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

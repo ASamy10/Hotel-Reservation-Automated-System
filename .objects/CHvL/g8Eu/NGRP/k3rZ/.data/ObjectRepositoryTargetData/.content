@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="n-rll1xAm0OaWFy-UTicIA" Reference="ccD7r_k8NkOXDJni3b0WrQ/k3rZx74afEa-zVRaPQU9gw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/index.html" DesignTimeRectangle="1006, 778, 562, 96" DesignTimeScaleFactor="2" ElementType="Text" FullSelectorArgument="&lt;webctrl id='bui-calendar-month-2027-9' tag='H3' /&gt;" FuzzySelectorArgument="&lt;webctrl id='bui-calendar-month-2027-9' tag='H3' type='' class='e7addce19e af236b7586' /&gt;" Guid="db8fd9f3-03f6-40b3-b38b-9e025e570791" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com | Official site | The best hotels, flights, car rentals &amp;amp; accommodations' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1224, 705, 109, 37" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Calendar' parentid='calendar-searchboxdatepicker-tab-trigger' tag='SPAN' /&gt;" Guid="e251b506-0be0-4901-8925-0d4d82bfa108" ImageBase64="" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d80911496aaeab4dd6b1d011e65a300e.png" xmlns="">002V9oOjCfE-hbPU1wVHImA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

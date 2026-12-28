@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rPdvDgwuwEOY5gzXwMWIwQ" Reference="ccD7r_k8NkOXDJni3b0WrQ/u1WACvGXo0qGyiINh3ABZw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/index.html" DesignTimeRectangle="1587, 847, 80, 88" DesignTimeScaleFactor="2" FullSelectorArgument="[string.Format(&quot;&lt;webctrl aria-labelledby='bui-calendar-month-2027-0' tag='TABLE' /&gt;&lt;webctrl tag='SPAN' aria-label='*{0}*' /&gt;&quot;, checkOutDateFormat)]" Guid="aa53c05e-850b-4b05-8652-c771f56859dd" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com | Official site | The best hotels, flights, car rentals &amp;amp; accommodations' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="965421c5e85317ed44f7733056c05b87.png" xmlns="">0HkVW71ywlEGmTrZEPAYSaQ</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="Monday, January 18, 2027" Name="checkOutDateFormat" />
+    </scg:List>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

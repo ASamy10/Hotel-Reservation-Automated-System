@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Find your next stay",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "1MY9dRbAN0mNrpSUse8ZoQ",
+  "Reference": "ccD7r_k8NkOXDJni3b0WrQ/1MY9dRbAN0mNrpSUse8ZoQ",
+  "ParentRef": "ccD7r_k8NkOXDJni3b0WrQ/NGRPSo3PBEqiARAOIuLDDw",
+  "Created": "2026-12-27T15:26:49.609753Z",
+  "Updated": "2026-12-27T15:26:49.609753Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

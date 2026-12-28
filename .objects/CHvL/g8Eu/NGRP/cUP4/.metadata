@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Search deals on hotels,…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "cUP4eeWUo0KERluIwnLKyg",
+  "Reference": "ccD7r_k8NkOXDJni3b0WrQ/cUP4eeWUo0KERluIwnLKyg",
+  "ParentRef": "ccD7r_k8NkOXDJni3b0WrQ/NGRPSo3PBEqiARAOIuLDDw",
+  "Created": "2026-12-27T19:38:53.5175888Z",
+  "Updated": "2026-12-27T19:38:53.5175888Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

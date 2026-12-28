@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="BxrK6N1EiEmmhBjwcMTxTw" Reference="ccD7r_k8NkOXDJni3b0WrQ/hfTZE7cAakaqo7jfcJvgGw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/index.html" DesignTimeRectangle="1600, 578, 562, 96" DesignTimeScaleFactor="2" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='bui-calendar-month-2027-*' tag='H3' type='' class='e7addce19e af236b7586' /&gt;" Guid="f790369a-63e9-4781-91d2-0c6ab9dfd2e7" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com | Official site | The best hotels, flights, car rentals &amp;amp; accommodations' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1584, 472, 610, 104" ElementType="Button" FullSelectorArgument="&lt;webctrl id='flexible-searchboxdatepicker-tab-trigger' tag='BUTTON' /&gt;" Guid="e97e870a-9f23-4970-92de-96f723eb5175" ImageBase64="" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8baffaa43af8e63a1dd8b91894dc4879.png" xmlns="">0bPlSk4f8BEGtSlV7sC9NvA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

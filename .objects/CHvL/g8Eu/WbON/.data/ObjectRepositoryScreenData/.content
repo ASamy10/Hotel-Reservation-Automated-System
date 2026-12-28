@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="PIHOhGQXTkKT_JxkbJ93yA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-13, -13, 2586, 1530" BrowserType="Edge" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAHYcAAB2HAY/l8WUAAACJSURBVDhPY2BgYGAQCZn5n8G0gSQM1kOuZlRDsEiQhJE5E5af+L/n1F04BvEJuhCZ8+fPX6wYQxMhA9D5IJdgaCTGAJA3QHyHjAWYGvEZgI4xNJFqAMkugPFBfgfxyQ4DmAGgsADxQVEqPe0KGOM1AB3DXADTTJIByM4n6AKyMIYACZiizATLzgCArym7xJYpewAAAABJRU5ErkJggg==" Selector="&lt;html app='msedge.exe' title='Booking.com: Hotels in Istanbul. Book your hotel now!' /&gt;" Title="Booking.com: Hotels in Istanbul. Book your hotel now!" Url="https://www.booking.com/searchresults.html?label=mkt123sc-8e7b3bac-0572-43c6-9488-70316d8d9678&amp;aid=304142&amp;ss=Istanbul&amp;ssne=Istanbul&amp;ssne_untouched=Istanbul&amp;efdco=1&amp;lang=en-us&amp;sb=1&amp;src_elem=sb&amp;dest_id=-755070&amp;dest_type=city&amp;checkin=2027-01-17&amp;checkout=2027-01-18&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;order=class" Version="V1">
+      <imageRef attrName="InformativeScreenshot" originalValue="44eda4e5993ce4a7c16fb355dbd800dc.jpg" xmlns="">0mk4GsoidJU2jb67T50lY3w</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Tk9f1nIGjkCEURrHCeO12A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com" DesignTimeRectangle="1781, 576, 72, 72" DesignTimeScaleFactor="2" ElementType="Button" FullSelectorArgument="&lt;webctrl aria-label='Dismiss sign-in info.' tag='BUTTON' type='button' /&gt;" Guid="627f43cc-7e2a-425f-ac19-4a78a4bface4" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEwAAABMCAYAAADHl1ErAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAHYcAAB2HAY/l8WUAAAFUSURBVHhe7dRLCsMwDADRniP3P0uu1aKuSgjGE9uSCzPgTfwBvUVeb0O9rh+snWAwwWCCwQSDCQYTDCYYTDCYYDDBYILBBIMJBhMMJhhMMJhgMMFggsEEgwkGEwwmGEww2F+Dnef5XZmlgh3H8V0zhow3Zr7XWwnY6JC/WLEySwW7DvoEbcYbI6WCRSMDj9ydVTpY9GTwJ3dWVAIWEQBydnVlYFEPRM+ZzErBohZIa6+qcrDoDubu2w5tARZdgXbEirYBi+7QdsKKBINtA3aHtSPaFmBXLH/6jVowrb2qSsF6QHrOZFYGRiDI2dWVgD0BeHJnRelgI4OP3J1VKtiMgWe8MVIq2KxBK9FKwGYM+Is2473eUsFWlIkV/T1YdoLBBIMJBhMMJhhMMJhgMMFggsEEgwkGEwwmGEwwmGAwwWCCwQSDCQYTDCYYTDCYYDDBYILBPopPagu0QOwMAAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com | Official site | The best hotels, flights, car rentals &amp;amp; accommodations' /&gt;" SearchSteps="Selector, Image" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="dcfd01ed2049902f05dee802911572a1.png" xmlns="">0TEevfkN3IUm2lBFQTqjbCw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

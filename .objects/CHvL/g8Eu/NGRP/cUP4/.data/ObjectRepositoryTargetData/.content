@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4WLJJhJ8-UCQr5RRXijQMQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/index.html" DesignTimeRectangle="178, 695, 1030, 64" DesignTimeScaleFactor="2" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='P' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='P' type='' class='b4b2ed0a92 f77a73f1ba f3fe331455' aaname='Search deals on hotels, homes, and much more...' check:innerText='Search deals on hotels, homes, and much more...' /&gt;" Guid="3c26424a-8fdd-44bb-adca-e8b6c216edb5" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com | Official site | The best hotels, flights, car rentals &amp;amp; accommodations' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="178, 563, 1030, 124" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='HeroBannerDesktop' tag='SPAN' /&gt;" Guid="f38a25dc-3f80-4a9b-a00d-028a8f943d54" ImageBase64="" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e614a5987ba6f590ce0ed322cc756d00.png" xmlns="">0RxhTwHxDbUWuzpoyt9pZyw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
