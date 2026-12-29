@@ -109,7 +109,7 @@
         <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:ForEach x:TypeArguments="sd:DataColumn" CurrentIndex="{x:Null}" DisplayName="For Each column" sap:VirtualizedContainerService.HintSize="489.14285714285717,607.4285714285714" sap2010:WorkflowViewState.IdRef="ForEach`1_2" Values="[in_Row.Table.Columns]">
+    <ui:ForEach x:TypeArguments="sd:DataColumn" CurrentIndex="{x:Null}" DisplayName="For Each column: check for an empty cell" sap:VirtualizedContainerService.HintSize="489.14285714285717,607.4285714285714" sap2010:WorkflowViewState.IdRef="ForEach`1_2" Values="[in_Row.Table.Columns]">
       <ui:ForEach.Body>
         <ActivityAction x:TypeArguments="sd:DataColumn">
           <ActivityAction.Argument>
@@ -121,7 +121,7 @@
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <If Condition="[String.IsNullOrWhiteSpace(in_Row(column).ToString)]" sap:VirtualizedContainerService.HintSize="452.57142857142856,415.42857142857144" sap2010:WorkflowViewState.IdRef="If_1">
+            <If DisplayName="If the cell is empty" Condition="[String.IsNullOrWhiteSpace(in_Row(column).ToString)]" sap:VirtualizedContainerService.HintSize="452.57142857142856,415.42857142857144" sap2010:WorkflowViewState.IdRef="If_1">
               <If.Then>
                 <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450.2857142857143,227.42857142857142" sap2010:WorkflowViewState.IdRef="Sequence_4">
                   <sap:WorkflowViewStateService.ViewState>
@@ -129,7 +129,7 @@
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <Assign sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_1">
+                  <Assign DisplayName="Assign: add empty-cell problem" sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_1">
                     <Assign.To>
                       <OutArgument x:TypeArguments="x:String">[errorsText]</OutArgument>
                     </Assign.To>
@@ -153,7 +153,7 @@
         </ActivityAction>
       </ui:ForEach.Body>
     </ui:ForEach>
-    <If Condition="[Not String.IsNullOrWhiteSpace(in_Row(&quot;Email&quot;).ToString) AndAlso Not System.Text.RegularExpressions.Regex.IsMatch(in_Row(&quot;Email&quot;).ToString.Trim, &quot;^[^@\s]+@[^@\s]+\.[^@\s]+$&quot;)]" sap:VirtualizedContainerService.HintSize="489.14285714285717,424.57142857142856" sap2010:WorkflowViewState.IdRef="If_2">
+    <If DisplayName="If email is not a valid address" Condition="[Not String.IsNullOrWhiteSpace(in_Row(&quot;Email&quot;).ToString) AndAlso Not System.Text.RegularExpressions.Regex.IsMatch(in_Row(&quot;Email&quot;).ToString.Trim, &quot;^[^@\s]+@[^@\s]+\.[^@\s]+$&quot;)]" sap:VirtualizedContainerService.HintSize="489.14285714285717,424.57142857142856" sap2010:WorkflowViewState.IdRef="If_2">
       <If.Then>
         <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450.2857142857143,227.42857142857142" sap2010:WorkflowViewState.IdRef="Sequence_6">
           <sap:WorkflowViewStateService.ViewState>
@@ -161,7 +161,7 @@
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <Assign sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_2">
+          <Assign DisplayName="Assign: add email problem" sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_2">
             <Assign.To>
               <OutArgument x:TypeArguments="x:String">[errorsText]</OutArgument>
             </Assign.To>
@@ -181,7 +181,7 @@
         </Sequence>
       </If.Else>
     </If>
-    <If Condition="[Not String.IsNullOrWhiteSpace(in_Row(&quot;Check-in&quot;).ToString) AndAlso Not IsDate(in_Row(&quot;Check-in&quot;))]" sap:VirtualizedContainerService.HintSize="489.14285714285717,391.42857142857144" sap2010:WorkflowViewState.IdRef="If_3">
+    <If DisplayName="If check-in is not a valid date" Condition="[Not String.IsNullOrWhiteSpace(in_Row(&quot;Check-in&quot;).ToString) AndAlso Not IsDate(in_Row(&quot;Check-in&quot;))]" sap:VirtualizedContainerService.HintSize="489.14285714285717,391.42857142857144" sap2010:WorkflowViewState.IdRef="If_3">
       <If.Then>
         <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450.2857142857143,227.42857142857142" sap2010:WorkflowViewState.IdRef="Sequence_8">
           <sap:WorkflowViewStateService.ViewState>
@@ -189,7 +189,7 @@
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <Assign sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_3">
+          <Assign DisplayName="Assign: add check-in problem" sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_3">
             <Assign.To>
               <OutArgument x:TypeArguments="x:String">[errorsText]</OutArgument>
             </Assign.To>
@@ -200,7 +200,7 @@
         </Sequence>
       </If.Then>
     </If>
-    <If Condition="[Not String.IsNullOrWhiteSpace(in_Row(&quot;Check-out&quot;).ToString) AndAlso Not IsDate(in_Row(&quot;Check-out&quot;))]" sap:VirtualizedContainerService.HintSize="489.14285714285717,424.57142857142856" sap2010:WorkflowViewState.IdRef="If_4">
+    <If DisplayName="If check-out is not a valid date" Condition="[Not String.IsNullOrWhiteSpace(in_Row(&quot;Check-out&quot;).ToString) AndAlso Not IsDate(in_Row(&quot;Check-out&quot;))]" sap:VirtualizedContainerService.HintSize="489.14285714285717,424.57142857142856" sap2010:WorkflowViewState.IdRef="If_4">
       <If.Then>
         <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450.2857142857143,227.42857142857142" sap2010:WorkflowViewState.IdRef="Sequence_9">
           <sap:WorkflowViewStateService.ViewState>
@@ -208,7 +208,7 @@
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <Assign sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_4">
+          <Assign DisplayName="Assign: add check-out problem" sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_4">
             <Assign.To>
               <OutArgument x:TypeArguments="x:String">[errorsText]</OutArgument>
             </Assign.To>
@@ -228,7 +228,7 @@
         </Sequence>
       </If.Else>
     </If>
-    <If Condition="[IsDate(in_Row(&quot;Check-in&quot;)) AndAlso IsDate(in_Row(&quot;Check-out&quot;)) AndAlso CDate(in_Row(&quot;Check-out&quot;)) &lt;= CDate(in_Row(&quot;Check-in&quot;))]" sap:VirtualizedContainerService.HintSize="489.14285714285717,391.42857142857144" sap2010:WorkflowViewState.IdRef="If_5">
+    <If DisplayName="If check-out is not after check-in" Condition="[IsDate(in_Row(&quot;Check-in&quot;)) AndAlso IsDate(in_Row(&quot;Check-out&quot;)) AndAlso CDate(in_Row(&quot;Check-out&quot;)) &lt;= CDate(in_Row(&quot;Check-in&quot;))]" sap:VirtualizedContainerService.HintSize="489.14285714285717,391.42857142857144" sap2010:WorkflowViewState.IdRef="If_5">
       <If.Then>
         <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450.2857142857143,227.42857142857142" sap2010:WorkflowViewState.IdRef="Sequence_10">
           <sap:WorkflowViewStateService.ViewState>
@@ -236,7 +236,7 @@
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <Assign sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_5">
+          <Assign DisplayName="Assign: add date order problem" sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_5">
             <Assign.To>
               <OutArgument x:TypeArguments="x:String">[errorsText]</OutArgument>
             </Assign.To>
@@ -247,7 +247,7 @@
         </Sequence>
       </If.Then>
     </If>
-    <If Condition="[IsNumeric(in_Row(&quot;Age&quot;)) AndAlso (CInt(in_Row(&quot;Age&quot;)) &lt; 18 OrElse CInt(in_Row(&quot;Age&quot;)) &gt; 65)]" sap:VirtualizedContainerService.HintSize="489.14285714285717,391.42857142857144" sap2010:WorkflowViewState.IdRef="If_6">
+    <If DisplayName="If age is not 18 to 65" Condition="[IsNumeric(in_Row(&quot;Age&quot;)) AndAlso (CInt(in_Row(&quot;Age&quot;)) &lt; 18 OrElse CInt(in_Row(&quot;Age&quot;)) &gt; 65)]" sap:VirtualizedContainerService.HintSize="489.14285714285717,391.42857142857144" sap2010:WorkflowViewState.IdRef="If_6">
       <If.Then>
         <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450.2857142857143,227.42857142857142" sap2010:WorkflowViewState.IdRef="Sequence_12">
           <sap:WorkflowViewStateService.ViewState>
@@ -255,7 +255,7 @@
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <Assign sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_6">
+          <Assign DisplayName="Assign: add age problem" sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_6">
             <Assign.To>
               <OutArgument x:TypeArguments="x:String">[errorsText]</OutArgument>
             </Assign.To>
@@ -266,7 +266,7 @@
         </Sequence>
       </If.Then>
     </If>
-    <Assign sap:VirtualizedContainerService.HintSize="489.14285714285717,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_7">
+    <Assign DisplayName="Assign out_Errors" sap:VirtualizedContainerService.HintSize="489.14285714285717,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_7">
       <Assign.To>
         <OutArgument x:TypeArguments="x:String">[out_Errors]</OutArgument>
       </Assign.To>

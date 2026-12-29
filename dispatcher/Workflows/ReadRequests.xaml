@@ -106,7 +106,7 @@
         <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:ReadRange AddHeaders="True" DataTable="[out_dtRequests]" DisplayName="Read Range Workbook" sap:VirtualizedContainerService.HintSize="450.2857142857143,220" sap2010:WorkflowViewState.IdRef="ReadRange_1" SheetName="[in_SheetName]" WorkbookPathResource="[UiPath.Platform.ResourceHandling.LocalResource.FromPath(in_FilePath)]">
+    <ui:ReadRange AddHeaders="True" DataTable="[out_dtRequests]" DisplayName="Read Range Workbook: requests sheet" sap:VirtualizedContainerService.HintSize="450.2857142857143,220" sap2010:WorkflowViewState.IdRef="ReadRange_1" SheetName="[in_SheetName]" WorkbookPathResource="[UiPath.Platform.ResourceHandling.LocalResource.FromPath(in_FilePath)]">
       <ui:ReadRange.Range>
         <InArgument x:TypeArguments="x:String">
           <Literal x:TypeArguments="x:String" Value="" />

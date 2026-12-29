@@ -124,9 +124,9 @@
         <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:LogMessage DisplayName="Log Message Process Start" sap:VirtualizedContainerService.HintSize="508.57142857142856,176.57142857142858" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Started Process&quot;]" />
-    <ui:Comment DisplayName="Comment (placeholder)" sap:VirtualizedContainerService.HintSize="508.57142857142856,88.57142857142857" sap2010:WorkflowViewState.IdRef="Comment_1" Text="//  Invoke steps of the process" />
-    <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[in_TransactionItem]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="508.57142857142856,1441.142857142857" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+    <ui:LogMessage DisplayName="Log: process start" sap:VirtualizedContainerService.HintSize="508.57142857142856,176.57142857142858" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Started Process&quot;]" />
+    <ui:Comment DisplayName="Comment: dispatcher steps" sap:VirtualizedContainerService.HintSize="508.57142857142856,88.57142857142857" sap2010:WorkflowViewState.IdRef="Comment_1" Text="//  Invoke steps of the process" />
+    <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[in_TransactionItem]" DisplayName="For Each request" sap:VirtualizedContainerService.HintSize="508.57142857142856,1441.142857142857" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
       <ui:ForEachRow.Body>
         <ActivityAction x:TypeArguments="sd:DataRow">
           <ActivityAction.Argument>
@@ -138,13 +138,13 @@
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="ValidateRequest - Invoke Workflow File (Workflows\ValidateRequest.xaml)" sap:VirtualizedContainerService.HintSize="472,178.28571428571428" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Workflows\ValidateRequest.xaml">
+            <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Invoke ValidateRequest" sap:VirtualizedContainerService.HintSize="472,178.28571428571428" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="Workflows\ValidateRequest.xaml">
               <ui:InvokeWorkflowFile.Arguments>
                 <OutArgument x:TypeArguments="x:String" x:Key="out_Errors">[rowErrors]</OutArgument>
                 <InArgument x:TypeArguments="sd:DataRow" x:Key="in_Row">[CurrentRow]</InArgument>
               </ui:InvokeWorkflowFile.Arguments>
             </ui:InvokeWorkflowFile>
-            <If Condition="[String.IsNullOrEmpty(rowErrors)]" sap:VirtualizedContainerService.HintSize="472,1019.4285714285714" sap2010:WorkflowViewState.IdRef="If_1">
+            <If DisplayName="If the request is valid" Condition="[String.IsNullOrEmpty(rowErrors)]" sap:VirtualizedContainerService.HintSize="472,1019.4285714285714" sap2010:WorkflowViewState.IdRef="If_1">
               <If.Then>
                 <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="469.7142857142857,274.2857142857143" sap2010:WorkflowViewState.IdRef="Sequence_3">
                   <sap:WorkflowViewStateService.ViewState>
@@ -152,7 +152,7 @@
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[CurrentRow.ItemArray]" DataTable="[dtValid]" DisplayName="Add Data Row" sap:VirtualizedContainerService.HintSize="435.42857142857144,214.28571428571428" sap2010:WorkflowViewState.IdRef="AddDataRow_1" />
+                  <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[CurrentRow.ItemArray]" DataTable="[dtValid]" DisplayName="Add Data Row: copy the request to dtValid" sap:VirtualizedContainerService.HintSize="435.42857142857144,214.28571428571428" sap2010:WorkflowViewState.IdRef="AddDataRow_1" />
                 </Sequence>
               </If.Then>
               <If.Else>
@@ -162,8 +162,8 @@
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="435.42857142857144,176.57142857142858" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Warn" Message="[&quot;Request &quot; + CurrentRow(&quot;Request ID&quot;).ToString + &quot; refused as invalid: &quot; + rowErrors.Replace(Environment.NewLine, &quot; &quot;)]" />
-                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="SendFixEmail - Invoke Workflow File (Workflows\SendFixEmail.xaml)" sap:VirtualizedContainerService.HintSize="435.42857142857144,178.28571428571428" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="Workflows\SendFixEmail.xaml">
+                  <ui:LogMessage DisplayName="Log: request refused as invalid" sap:VirtualizedContainerService.HintSize="435.42857142857144,176.57142857142858" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Warn" Message="[&quot;Request &quot; + CurrentRow(&quot;Request ID&quot;).ToString + &quot; refused as invalid: &quot; + rowErrors.Replace(Environment.NewLine, &quot; &quot;)]" />
+                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Invoke SendFixEmail" sap:VirtualizedContainerService.HintSize="435.42857142857144,178.28571428571428" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="Workflows\SendFixEmail.xaml">
                     <ui:InvokeWorkflowFile.Arguments>
                       <InArgument x:TypeArguments="scg:Dictionary(x:String, x:Object)" x:Key="in_Config">[in_Config]</InArgument>
                       <InArgument x:TypeArguments="x:String" x:Key="in_Errors">[rowErrors]</InArgument>
@@ -171,7 +171,7 @@
                       <InArgument x:TypeArguments="x:String" x:Key="in_RequestID">[CurrentRow("Request ID").ToString]</InArgument>
                     </ui:InvokeWorkflowFile.Arguments>
                   </ui:InvokeWorkflowFile>
-                  <Assign sap:VirtualizedContainerService.HintSize="435.42857142857144,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_1">
+                  <Assign DisplayName="Assign: invalidCount + 1" sap:VirtualizedContainerService.HintSize="435.42857142857144,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_1">
                     <Assign.To>
                       <OutArgument x:TypeArguments="x:Int32">[invalidCount]</OutArgument>
                     </Assign.To>
@@ -186,8 +186,8 @@
         </ActivityAction>
       </ui:ForEachRow.Body>
     </ui:ForEachRow>
-    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="508.57142857142856,176.57142857142858" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Validation done: &quot; + dtValid.Rows.Count.ToString + &quot; valid, &quot; + invalidCount.ToString + &quot; invalid&quot;]" />
-    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="AddRequestsToQueue - Invoke Workflow File (Workflows\AddRequestsToQueue.xaml)" sap:VirtualizedContainerService.HintSize="508.57142857142856,178.28571428571428" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="Workflows\AddRequestsToQueue.xaml">
+    <ui:LogMessage DisplayName="Log: validation counts" sap:VirtualizedContainerService.HintSize="508.57142857142856,176.57142857142858" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Validation done: &quot; + dtValid.Rows.Count.ToString + &quot; valid, &quot; + invalidCount.ToString + &quot; invalid&quot;]" />
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="Invoke AddRequestsToQueue" sap:VirtualizedContainerService.HintSize="508.57142857142856,178.28571428571428" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="Workflows\AddRequestsToQueue.xaml">
       <ui:InvokeWorkflowFile.Arguments>
         <OutArgument x:TypeArguments="sd:DataTable" x:Key="out_dtNotAdded">[dtNotAdded]</OutArgument>
         <InArgument x:TypeArguments="sd:DataTable" x:Key="in_dtValid">[dtValid]</InArgument>
@@ -195,7 +195,7 @@
         <InArgument x:TypeArguments="x:String" x:Key="in_FolderPath">[in_Config("OrchestratorFolder").ToString]</InArgument>
       </ui:InvokeWorkflowFile.Arguments>
     </ui:InvokeWorkflowFile>
-    <Assign sap:VirtualizedContainerService.HintSize="508.57142857142856,176.57142857142858" sap2010:WorkflowViewState.IdRef="Assign_2">
+    <Assign DisplayName="Assign alreadyCount" sap:VirtualizedContainerService.HintSize="508.57142857142856,176.57142857142858" sap2010:WorkflowViewState.IdRef="Assign_2">
       <Assign.To>
         <OutArgument x:TypeArguments="x:Int32">[alreadyCount]</OutArgument>
       </Assign.To>
@@ -203,7 +203,7 @@
         <InArgument x:TypeArguments="x:Int32">[If(dtNotAdded Is Nothing, 0, dtNotAdded.Rows.Count)]</InArgument>
       </Assign.Value>
     </Assign>
-    <If Condition="[alreadyCount &gt; 0]" sap:VirtualizedContainerService.HintSize="508.57142857142856,625.7142857142857" sap2010:WorkflowViewState.IdRef="If_2">
+    <If DisplayName="If some requests are already in the queue" Condition="[alreadyCount &gt; 0]" sap:VirtualizedContainerService.HintSize="508.57142857142856,625.7142857142857" sap2010:WorkflowViewState.IdRef="If_2">
       <If.Then>
         <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="486.85714285714283,461.7142857142857" sap2010:WorkflowViewState.IdRef="Sequence_6">
           <sap:WorkflowViewStateService.ViewState>
@@ -211,7 +211,7 @@
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dtNotAdded]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="452.57142857142856,401.7142857142857" sap2010:WorkflowViewState.IdRef="ForEachRow_2">
+          <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dtNotAdded]" DisplayName="For Each request already in the queue" sap:VirtualizedContainerService.HintSize="452.57142857142856,401.7142857142857" sap2010:WorkflowViewState.IdRef="ForEachRow_2">
             <ui:ForEachRow.Body>
               <ActivityAction x:TypeArguments="sd:DataRow">
                 <ActivityAction.Argument>
@@ -223,7 +223,7 @@
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Warn" Message="[&quot;Request &quot; + dtValid.Rows(CInt(CurrentRow(0)) - 1)(&quot;Request ID&quot;).ToString + &quot; is already in the queue, skipped (&quot; + CurrentRow(1).ToString + &quot;)&quot;]" />
+                  <ui:LogMessage DisplayName="Log: request already in the queue" sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Warn" Message="[&quot;Request &quot; + dtValid.Rows(CInt(CurrentRow(0)) - 1)(&quot;Request ID&quot;).ToString + &quot; is already in the queue, skipped (&quot; + CurrentRow(1).ToString + &quot;)&quot;]" />
                 </Sequence>
               </ActivityAction>
             </ui:ForEachRow.Body>
@@ -231,6 +231,6 @@
         </Sequence>
       </If.Then>
     </If>
-    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="508.57142857142856,167.42857142857142" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;Dispatcher summary: &quot; + (dtValid.Rows.Count - alreadyCount).ToString + &quot; added, &quot; + invalidCount.ToString + &quot; refused as invalid, &quot; + alreadyCount.ToString + &quot; already in the queue&quot;]" />
+    <ui:LogMessage DisplayName="Log: dispatcher summary" sap:VirtualizedContainerService.HintSize="508.57142857142856,167.42857142857142" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;Dispatcher summary: &quot; + (dtValid.Rows.Count - alreadyCount).ToString + &quot; added, &quot; + invalidCount.ToString + &quot; refused as invalid, &quot; + alreadyCount.ToString + &quot; already in the queue&quot;]" />
   </Sequence>
 </Activity>

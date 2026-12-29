@@ -111,7 +111,7 @@
         <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:AddDataColumn x:TypeArguments="x:String" AllowDBNull="{x:Null}" AutoIncrement="{x:Null}" Column="{x:Null}" DefaultValue="{x:Null}" MaxLength="{x:Null}" Unique="{x:Null}" ColumnName="Reference" DataTable="[dtToUpload]" DisplayName="Add Data Column" sap:VirtualizedContainerService.HintSize="452.57142857142856,223.42857142857142" sap2010:WorkflowViewState.IdRef="AddDataColumn`1_2" />
+    <ui:AddDataColumn x:TypeArguments="x:String" AllowDBNull="{x:Null}" AutoIncrement="{x:Null}" Column="{x:Null}" DefaultValue="{x:Null}" MaxLength="{x:Null}" Unique="{x:Null}" ColumnName="Reference" DataTable="[dtToUpload]" DisplayName="Add Data Column Reference" sap:VirtualizedContainerService.HintSize="452.57142857142856,223.42857142857142" sap2010:WorkflowViewState.IdRef="AddDataColumn`1_2" />
     <ui:AddDataColumn x:TypeArguments="x:String" AllowDBNull="{x:Null}" AutoIncrement="{x:Null}" Column="{x:Null}" DefaultValue="{x:Null}" MaxLength="{x:Null}" Unique="{x:Null}" ColumnName="CheckInText" DataTable="[dtToUpload]" DisplayName="Add Data Column CheckInText" sap2010:WorkflowViewState.IdRef="AddDataColumn_CheckIn" />
     <ui:AddDataColumn x:TypeArguments="x:String" AllowDBNull="{x:Null}" AutoIncrement="{x:Null}" Column="{x:Null}" DefaultValue="{x:Null}" MaxLength="{x:Null}" Unique="{x:Null}" ColumnName="CheckOutText" DataTable="[dtToUpload]" DisplayName="Add Data Column CheckOutText" sap2010:WorkflowViewState.IdRef="AddDataColumn_CheckOut" />
     <ui:ForEach x:TypeArguments="sd:DataColumn" CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="The queue refuses column names with a dot, so 'No. of travellers' becomes 'No_ of travellers' (the key the performer reads)." DisplayName="For Each column: replace dots in the name" sap2010:WorkflowViewState.IdRef="ForEach`1_RenameColumns" Values="[dtToUpload.Columns]">
@@ -133,7 +133,7 @@
         </ActivityAction>
       </ui:ForEach.Body>
     </ui:ForEach>
-    <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dtToUpload]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="452.57142857142856,410.85714285714283" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+    <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dtToUpload]" DisplayName="For Each request: fill Reference and dates" sap:VirtualizedContainerService.HintSize="452.57142857142856,410.85714285714283" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
       <ui:ForEachRow.Body>
         <ActivityAction x:TypeArguments="sd:DataRow">
           <ActivityAction.Argument>
@@ -145,7 +145,7 @@
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <Assign sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_1">
+            <Assign DisplayName="Assign Reference = Request ID" sap:VirtualizedContainerService.HintSize="416,167.42857142857142" sap2010:WorkflowViewState.IdRef="Assign_1">
               <Assign.To>
                 <OutArgument x:TypeArguments="x:Object">[CurrentRow("Reference")]</OutArgument>
               </Assign.To>
@@ -193,6 +193,6 @@
         </Assign.Value>
       </Assign>
     </Sequence>
-    <ui:BulkAddQueueItems FolderPath="[in_FolderPath]" TimeoutMS="{x:Null}" CommitType="ProcessAllIndependently" DisplayName="Bulk Add Queue Items" sap:VirtualizedContainerService.HintSize="452.57142857142856,220.57142857142858" sap2010:WorkflowViewState.IdRef="BulkAddQueueItems_1" QueueItemsDataTable="[dtToUpload]" QueueName="[in_QueueName]" Result="[out_dtNotAdded]" />
+    <ui:BulkAddQueueItems FolderPath="[in_FolderPath]" TimeoutMS="{x:Null}" CommitType="ProcessAllIndependently" DisplayName="Bulk Add Queue Items to the queue" sap:VirtualizedContainerService.HintSize="452.57142857142856,220.57142857142858" sap2010:WorkflowViewState.IdRef="BulkAddQueueItems_1" QueueItemsDataTable="[dtToUpload]" QueueName="[in_QueueName]" Result="[out_dtNotAdded]" />
   </Sequence>
 </Activity>
