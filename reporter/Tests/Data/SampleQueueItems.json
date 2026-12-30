@@ -1,0 +1,134 @@
+[
+  {
+    "Id": 104,
+    "Reference": "4",
+    "CreationTime": "2026-12-30T08:00:00Z",
+    "Status": "Failed",
+    "RetryNo": 0,
+    "SpecificContent": {
+      "Request ID": 4
+    },
+    "ProcessingException": {
+      "Reason": "Destination is missing",
+      "Type": "BusinessException"
+    }
+  },
+  {
+    "Id": 105,
+    "Reference": "5",
+    "CreationTime": "2026-12-30T08:00:00Z",
+    "Status": "Failed",
+    "RetryNo": 0,
+    "SpecificContent": {
+      "Request ID": 5
+    },
+    "ProcessingException": {
+      "Reason": "Number of rooms is invalid",
+      "Type": "BusinessException"
+    }
+  },
+  {
+    "Id": 106,
+    "Reference": "6",
+    "CreationTime": "2026-12-30T08:00:00Z",
+    "Status": "Failed",
+    "RetryNo": 0,
+    "SpecificContent": {
+      "Request ID": 6
+    },
+    "ProcessingException": {
+      "Reason": "Number of rooms is invalid",
+      "Type": "BusinessException"
+    }
+  },
+  {
+    "Id": 107,
+    "Reference": "7",
+    "CreationTime": "2026-12-30T08:00:00Z",
+    "Status": "Successful",
+    "RetryNo": 1,
+    "SpecificContent": {
+      "Request ID": 7
+    },
+    "ProcessingException": null
+  },
+  {
+    "Id": 108,
+    "Reference": "8",
+    "CreationTime": "2026-12-30T08:00:00Z",
+    "Status": "Successful",
+    "RetryNo": 0,
+    "SpecificContent": {
+      "Request ID": 8
+    },
+    "ProcessingException": null
+  },
+  {
+    "Id": 109,
+    "Reference": "9",
+    "CreationTime": "2026-12-30T08:00:00Z",
+    "Status": "Successful",
+    "RetryNo": 0,
+    "SpecificContent": {
+      "Request ID": 9
+    },
+    "ProcessingException": null
+  },
+  {
+    "Id": 110,
+    "Reference": "10",
+    "CreationTime": "2026-12-30T08:00:00Z",
+    "Status": "Successful",
+    "RetryNo": 0,
+    "SpecificContent": {
+      "Request ID": 10
+    },
+    "ProcessingException": null
+  },
+  {
+    "ProcessingException": {
+      "Reason": "Earlier failed attempt",
+      "Type": "ApplicationException"
+    },
+    "Status": "Failed",
+    "Reference": "7",
+    "RetryNo": 0,
+    "CreationTime": "2026-12-29T22:00:00Z",
+    "Id": 90
+  },
+  {
+    "CreationTime": "2026-12-30T07:00:00Z",
+    "Reference": "7",
+    "Id": 91,
+    "Status": "Retried",
+    "RetryNo": 0
+  },
+  {
+    "CreationTime": "2026-12-30T08:00:00Z",
+    "Reference": "11",
+    "Id": 111,
+    "Status": "New",
+    "RetryNo": 0
+  },
+  {
+    "CreationTime": "2026-12-30T08:00:00Z",
+    "Reference": "12",
+    "Id": 112,
+    "Status": "InProgress",
+    "RetryNo": 0
+  },
+  {
+    "CreationTime": "2026-12-29T21:59:59Z",
+    "Reference": "13",
+    "Id": 113,
+    "Status": "Successful",
+    "RetryNo": 0
+  },
+  {
+    "CreationTime": "2026-12-30T22:00:00Z",
+    "Reference": "14",
+    "Id": 114,
+    "Status": "Successful",
+    "RetryNo": 0
+  }
+]

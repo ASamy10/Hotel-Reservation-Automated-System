@@ -1,0 +1,32 @@
+VERIFIED TEAM ROBOT CONNECTION - 30 DECEMBER 2026
+
+Account: team2rtu@gmail.com
+Organization: team2_hb4hrz
+Tenant: DefaultTenant
+Queue: ReservationQueue
+Folder API path: team2rtu@gmail.com's workspace
+Folder browser label: My Workspace
+Credential asset: LeaveHR_SMTP
+Recipient: team2rtu@gmail.com
+Default delivery: Smtp
+
+The personal Robot account was signed out and the team account connected in Assistant.
+Verification\Robot-Team-Connection.json confirms CredentialSource=Robot, not just a browser/CLI login.
+The pre-existing Credential asset holds the app password that passed real Gmail authentication.
+No password is in project files, ZIP or logs.
+
+The native Reporter completed queue retrieval, timestamp selection, Excel writing, credential
+retrieval, SMTP submission and email archiving. Read-only inbox verification confirmed delivery
+and an exact attachment match. Today's actual report contains zero data rows.
+
+The team's current data is older: 56 records, comprising 2 New, 3 Abandoned, 2 Successful and
+49 Deleted records. Latest creation is 28 December. All queue statuses remained unchanged.
+A historical preview selected 26 eligible records from 28 December across 28 pages and produced
+7 deduplicated rows (2 Successful, 3 Abandoned, 2 Deleted). It was not sent.
+
+The server rejects CreationTime filters. Native Filter Builder applies final-status criteria;
+native Orchestrator HTTP Request reads page timestamps and local UTC bounds select the day.
+Page size is capped at 20 to respect OData query limits. Tenant security settings were untouched.
+
+The Reporter is verified. Completing a fresh performer run for final assignment data is a team
+task; no Dispatcher or Performer workflow, queue item status, or queue retry setting was changed.

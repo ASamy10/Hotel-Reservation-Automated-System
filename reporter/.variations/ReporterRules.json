@@ -1,0 +1,56 @@
+[
+  {
+    "ExpectedTotal": "7",
+    "ExpectedSuccessful": "4",
+    "ExpectedError": "",
+    "ExpectedFailed": "3",
+    "ExpectedSelected": "11",
+    "FixtureFile": "Tests\\Data\\SampleQueueItems.json",
+    "CaseName": "Normal outcomes and retry deduplication"
+  },
+  {
+    "ExpectedTotal": "0",
+    "ExpectedSuccessful": "0",
+    "ExpectedError": "",
+    "ExpectedFailed": "0",
+    "ExpectedSelected": "0",
+    "FixtureFile": "Tests\\Data\\EmptyQueueItems.json",
+    "CaseName": "Empty day"
+  },
+  {
+    "ExpectedTotal": "2",
+    "ExpectedSuccessful": "1",
+    "ExpectedError": "",
+    "ExpectedFailed": "1",
+    "ExpectedSelected": "2",
+    "FixtureFile": "Tests\\Data\\Fallback.json",
+    "CaseName": "Request ID and failure reason fallback"
+  },
+  {
+    "ExpectedTotal": "3",
+    "ExpectedSuccessful": "0",
+    "ExpectedError": "",
+    "ExpectedFailed": "1",
+    "ExpectedSelected": "3",
+    "FixtureFile": "Tests\\Data\\OtherFinalStatuses.json",
+    "CaseName": "All terminal statuses and exception Details"
+  },
+  {
+    "ExpectedTotal": "1",
+    "ExpectedSuccessful": "1",
+    "ExpectedError": "",
+    "ExpectedFailed": "0",
+    "ExpectedSelected": "1",
+    "FixtureFile": "Tests\\Data\\Boundaries.json",
+    "CaseName": "Inclusive start and exclusive end"
+  },
+  {
+    "ExpectedTotal": "0",
+    "ExpectedSuccessful": "0",
+    "ExpectedError": "neither Reference",
+    "ExpectedFailed": "0",
+    "ExpectedSelected": "1",
+    "FixtureFile": "Tests\\Data\\MissingReference.json",
+    "CaseName": "Missing identifier fails visibly"
+  }
+]

@@ -1,0 +1,16 @@
+<!-- discovery-metadata: cs=0 xaml=18 deps=5 -->
+# Hotel Reporter context
+
+Modern Windows / VisualBasic project from REFramework 26.10.1. Dependencies Excel 3.8.1, System 26.12.0, Mail 2.13.11, Testing 26.10.0, UIAutomation 26.10.11. Native XAML with one disposal line in SaveEmailCopy. Main uses four states and one daily-report Object sentinel; Framework/Process invokes seven small business workflows. Source queue access is read-only.
+
+The user authorized switching the actual Robot to team2rtu@gmail.com / team2_hb4hrz / DefaultTenant. The switch is complete and verified through CredentialSource=Robot. Current default Data/Config.json equals Data/Config.Team.json: ReservationQueue; API folder team2rtu@gmail.com's workspace, displayed as My Workspace; LeaveHR_SMTP credential; team2rtu@gmail.com recipient; Smtp delivery; Output/TeamReport. Personal Preview settings are preserved in Data/Config.Personal.example.json. Shared/TeamGmail is an older generic handover, not the live environment.
+
+The supplied app password was authenticated, stored in the existing Orchestrator credential and verified in the actual native mail flow. Never place it in files, arguments logged by workflows or output. The user has received one TEST ONLY technical message and one actual native daily report; each new SMTP run sends another summary. No automatic resend or duplicate verification sends.
+
+The live check revealed two date-filter issues. PropsImportedIntoFilterBuilder must be True to avoid empty legacy-property migration overwriting authored rules. The tenant rejects CreationTime in filters. Get Queue Items Filter Builder therefore excludes New/InProgress/Retried; native Orchestrator HTTP Request retrieves Id/CreationTime for each page and local UTC bounds select the Cairo day. Effective page size is capped at 20 so Id predicates stay below the OData node-count limit. Authentication/folder context is native; no tenant API security setting was changed. Metadata gaps and max pages fail rather than email partial data.
+
+BuildDailyReport deduplicates Reference (fallback SpecificContent Request ID) by RetryNo/Id and writes Request/Status/Reason. Workbook writer saves a temporary file then replaces the report. SendReportEmail retrieves credentials only in its consuming scope. SaveEmailCopy creates pending EML before SMTP and promotes it after success. Errors fault the single transaction and the job.
+
+Tests/ReporterRules_TestCase.xaml has six persisted .variations scenarios and 48 passing assertions. Current real checks: historical 28 December selected 26 final records over 28 pages into 7 rows (2 Successful/3 Abandoned/2 Deleted); 30 December selected zero over 3 pages; complete Main run sent the header-only workbook and inbox verification proved exact attachment integrity. All 56 source queue records remained unchanged. Verification/Team-EndToEnd-Summary.json and Native-Team-Email-Receipt.json are current evidence. Older personal/failure logs are historical, not current blockers.
+
+The team queue's latest records are dated 28 December with pending/abandoned and deleted history; a fresh completed performer run is needed before the final submission report. Do not manufacture final counts, reset the queue, change retry settings or modify Dispatcher/Performer. No GitHub push or project publication has been performed.

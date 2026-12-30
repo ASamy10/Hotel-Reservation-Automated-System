@@ -1,0 +1,35 @@
+TEAM REPORTER END-TO-END CHECK PASSED - 30 DECEMBER 2026
+
+The Robot is connected as team2rtu@gmail.com to team2_hb4hrz / DefaultTenant.
+Main.xaml ran successfully using the default team configuration from beginning to end:
+1. Loaded settings and resolved today's Cairo reporting window.
+2. Read the actual team queue and creation metadata across three pages.
+3. Correctly selected zero requests created on today's date.
+4. Saved the header-only DailyReport.xlsx workbook.
+5. Retrieved the existing LeaveHR_SMTP Credential asset through the native activity.
+6. Sent the actual summary through native UiPath Send SMTP Email.
+7. Archived the message and completed REFramework successfully.
+8. Read-only inbox verification found that exact daily message and confirmed its workbook
+   attachment matched the saved file byte for byte. The summary stated 0 completed requests.
+
+Recipient: team2rtu@gmail.com
+Subject: Hotel reservations daily report - 2026-12-30
+Native received message date: Wed, 30 Dec 2026 21:52:27 +0200
+Evidence: Verification\Native-Team-Email-Receipt.json
+Received message: Output\TeamReport\Received-ReporterEmail.eml
+Native log: Output\TeamReport\Reporter.txt
+Full summary: Verification\Team-EndToEnd-Summary.json
+
+Earlier, one separately labelled technical SMTP test also passed with the supplied app password.
+Its evidence remains in Verification\SMTP-Test. The password is stored in Orchestrator only.
+There have been two authorised email sends total: one technical test and one actual native summary.
+No additional email is needed merely to repeat verification.
+
+The live historical preview proved date filtering and paging with nonempty data: 26 eligible
+records across 28 pages, deduplicated to 7 rows (2 Successful, 3 Abandoned, 2 Deleted). It was not sent.
+All 56 source queue record statuses remained unchanged. Tenant security settings were not changed.
+
+The Reporter itself is verified. The team's current queue is older and has unfinished requests.
+After a fresh dispatcher/performer run is completed, run Main again for final submission results.
+Data\Config.json now targets the team environment with Smtp enabled, so each successful run sends
+another summary. The prior personal Preview config is preserved separately as an example.
