@@ -1,0 +1,25 @@
+HOTEL REPORTER - COMPLETED AND VERIFIED ON TEAM ROBOT, 30 DECEMBER 2026
+
+[x] Review brief, instructor/team source and handover.
+[x] Build separate native VB/XAML REFramework Reporter.
+[x] Install approved packages and implement report, workbook, preview and SMTP workflows.
+[x] Verify six rule scenarios / 48 assertions and expected failure handling.
+[x] Preserve isolated personal and sample configurations and outputs.
+[x] Inspect actual team queue, folder and existing credential.
+[x] Verify supplied Gmail app password, inbox delivery and attachment integrity.
+[x] Update the existing team mail Credential asset; no password in project files.
+[x] Switch the actual local Robot from personal account to the team account.
+[x] Correct API folder path and make the verified team configuration the default.
+[x] Fix live date selection with Filter Builder statuses, read-only metadata and bounded pages.
+[x] Validate the changed workflow and build successfully.
+[x] Verify historical date selection with nonempty live data and 28-page traversal.
+[x] Run native Main end to end, including asset retrieval and SMTP delivery.
+[x] Verify actual received daily email and exact workbook attachment.
+[x] Confirm all 56 source queue statuses unchanged and tenant security unchanged.
+[x] Save actual workbook, native log, sent/received EML and machine-readable evidence.
+[x] Update instructions and prepare verified transfer ZIP.
+
+The Reporter has no remaining execution blocker. Final assignment data requires a fresh,
+completed Dispatcher/Performer run by the team; current old queue data legitimately gives zero
+rows for today. No queue reset, status change, Dispatcher/Performer edit, publication or Git push
+was performed. Two authorised emails were sent: one technical test and one native daily summary.

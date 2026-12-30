@@ -1,0 +1,12 @@
+.local/
+.project/
+.settings/
+.tmh/
+**/~*.xaml
+**/~$*
+*.nupkg
+Output/
+Tests/Output/
+Exceptions_Screenshots/
+Verification/
+# Keep .variations: native test data is required after cloning.

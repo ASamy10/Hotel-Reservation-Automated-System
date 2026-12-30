@@ -1,0 +1,9 @@
+<Activity x:Class="Framework_GetTransactionData" mc:Ignorable="sap2010" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib">
+  <x:Members><x:Property Name="in_TransactionNumber" Type="InArgument(x:Int32)" /><x:Property Name="out_TransactionItem" Type="OutArgument(x:Object)" /></x:Members>
+  <VisualBasic.Settings><x:Null /></VisualBasic.Settings>
+  <TextExpression.NamespacesForImplementation><scg:List x:TypeArguments="x:String"><x:String>System</x:String></scg:List></TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation><scg:List x:TypeArguments="AssemblyReference"><AssemblyReference>System.Private.CoreLib</AssemblyReference><AssemblyReference>System.Runtime</AssemblyReference><AssemblyReference>System.Activities</AssemblyReference><AssemblyReference>Microsoft.VisualBasic</AssemblyReference></scg:List></TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Return exactly one daily report transaction" sap2010:Annotation.AnnotationText="A sentinel Object represents the whole daily report. This is deliberately not a QueueItem: the reporter must never reserve or update performer items. The second call returns Nothing and ends REFramework." sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Assign DisplayName="Get the daily report once" sap2010:WorkflowViewState.IdRef="Assign_1"><Assign.To><OutArgument x:TypeArguments="x:Object">[out_TransactionItem]</OutArgument></Assign.To><Assign.Value><InArgument x:TypeArguments="x:Object">[If(in_TransactionNumber = 1, New Object(), Nothing)]</InArgument></Assign.Value></Assign>
+  </Sequence>
+</Activity>

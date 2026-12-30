@@ -1,0 +1,37 @@
+REPORTER IS NOW CONNECTED AND VERIFIED ON THE TEAM ROBOT
+
+1. Open project.json in UiPath Studio.
+2. Run Main.xaml with in_ConfigFile blank.
+3. The default Config reads ReservationQueue from team2rtu@gmail.com's workspace
+   (shown as My Workspace in Orchestrator) and sends the summary to team2rtu@gmail.com.
+4. Credential asset: LeaveHR_SMTP. No password is stored in the project.
+5. Outputs: Output\TeamReport\DailyReport.xlsx, ReporterEmail.eml and Reporter.txt.
+   Received-ReporterEmail.eml is the actual inbox copy saved during verification.
+
+The full native run passed and its received attachment matched the workbook exactly.
+Today's count is zero because the current queue has no items created on 30 December.
+All 56 queue record statuses were unchanged. The team's fresh performer run is still needed
+to produce final submission results; the Reporter itself is working from beginning to end.
+
+PREVIEWS (Main in_ConfigFile argument)
+Tests\Config.Normal.json: fictional 4 Successful / 3 Failed example; no sending.
+Tests\Config.TeamTodayPreview.json: real team empty-day preview; no sending.
+Tests\Config.TeamHistorical.json: real team 28 December preview; two-item paging; no sending.
+Restore the Main argument to blank for normal live runs. Each successful live run sends another email.
+
+TRANSFER
+Copy the whole folder or extract Hotel_Reporter_MayaElbeltagy.zip, including .variations.
+Restore packages and connect the receiving Robot to team2_hb4hrz / DefaultTenant.
+An Edge login alone is not the Robot connection. The current machine's Robot is already switched.
+The older Shared / TeamGmail example is not the team's actual resource location.
+Data\Config.Personal.example.json preserves the previous personal environment separately.
+
+EVIDENCE
+Verification\Team-EndToEnd-Summary.json
+Verification\Robot-Team-Connection.json
+Verification\Native-Team-EndToEnd-Run.log
+Verification\Native-Team-Email-Receipt.json
+Verification\Final-Team-Build.log
+
+Before final submission, finish the intended new dispatcher/performer run, then run Reporter once,
+preserve the new workbook/email/log and capture the queue screenshot before any reset.

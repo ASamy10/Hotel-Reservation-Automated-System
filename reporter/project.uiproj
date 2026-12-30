@@ -1,0 +1,6 @@
+{
+  "Name": "Hotel_Reporter",
+  "ProjectType": "Process",
+  "Description": "Daily hotel reservation queue report and one summary email, portable between personal and team tenants.",
+  "MainFile": "Main.xaml"
+}
