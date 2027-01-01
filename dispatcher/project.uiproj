@@ -1,0 +1,6 @@
+{
+  "Name": "Hotel_Dispatcher",
+  "ProjectType": "Process",
+  "Description": "Reads travellers requests, validates them and adds valid ones to the queue",
+  "MainFile": "Main.xaml"
+}
