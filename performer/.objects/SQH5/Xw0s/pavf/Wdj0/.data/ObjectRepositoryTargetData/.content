@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="JHtNdpoqSkSNyvKjWkG4BQ" Reference="ccD7r_k8NkOXDJni3b0WrQ/Wdj0469L1k6l3LOhH6ncfA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/searchresults.html" DesignTimeRectangle="1100, 734, 392, 60" DesignTimeScaleFactor="1.5" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname='Sort by:' parentid='SearchResultsDesktop' tag='BUTTON' type='button' /&gt;" Guid="e8ceaa58-c7a3-419a-9563-e6fb8d11feb2" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com: Hotels in Mecca. Book your hotel now!' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1112, 746, 89, 36" ElementType="Text" FullSelectorArgument="&lt;webctrl id='sorters-left-panel-heading' tag='SPAN' /&gt;" Guid="8a75f28b-c4f1-41c5-aef0-d5eea5aa471b" ImageBase64="" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f3ac669a03519768c26d07939ee27192.png" xmlns="">0hkl1a20jUk6mlXYPP6-_ow</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

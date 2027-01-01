@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qAVs9kdw6Uu_OrjZEdcu9Q" Reference="ccD7r_k8NkOXDJni3b0WrQ/bpj9B6Wj4U-lxNkhafh7sg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/searchresults.html" DesignTimeRectangle="186, 379, 521, 80" DesignTimeScaleFactor="2" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname='Sort by:' parentid='SearchResultsDesktop' tag='BUTTON' type='button' /&gt;" Guid="05757e48-b2a6-4515-b39b-081944b854b3" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com: Hotels in *. Book your hotel now!' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="202, 395, 118, 48" ElementType="Text" FullSelectorArgument="&lt;webctrl id='sorters-left-panel-heading' tag='SPAN' /&gt;" Guid="93ba230d-9cf9-418c-8a64-fad59ca8f408" ImageBase64="" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bd9e9a1170807f982715c5fc8841d847.png" xmlns="">0_VIFr8mSsUWX0sNJjFVBrA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -5,11 +5,11 @@
       "activityDisplayName": "Get transaction item",
       "activityId": "GetQueueItem_2",
       "resource": "queue",
-      "key": "team2rtu@gmail.com's workspace.ReservationQueue",
-      "id": "queueteam2rtu@gmail.com's workspace.ReservationQueueteam2rtu@gmail.com's workspaceFalseReservationQueueFalse",
+      "key": "Shared.ReservationQueue",
+      "id": "queueShared.ReservationQueueSharedFalseReservationQueueFalse",
       "value": {
         "folderPath": {
-          "defaultValue": "team2rtu@gmail.com's workspace",
+          "defaultValue": "Shared",
           "isExpression": false,
           "displayName": "Folder path"
         },
@@ -17,6 +17,26 @@
           "defaultValue": "ReservationQueue",
           "isExpression": false,
           "displayName": "Queue name"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Get Credential",
+      "activityId": "GetRobotCredential_1",
+      "resource": "asset",
+      "key": "Shared.TeamGmail",
+      "id": "assetShared.TeamGmailSharedFalseTeamGmailFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "Shared",
+          "isExpression": false
+        },
+        "name": {
+          "defaultValue": "TeamGmail",
+          "isExpression": false
         }
       },
       "metadata": {

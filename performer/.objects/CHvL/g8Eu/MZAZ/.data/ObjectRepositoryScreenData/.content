@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="7fKZJWhLaUm732hJnyVreQ" Reference="ccD7r_k8NkOXDJni3b0WrQ/MZAZNTERW0mQX8CRHIV-AQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-11, -11, 3862, 2110" BrowserType="Chrome" ContentHash="qEmeOq51uU6jQBhpwHn8fA" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAACJSURBVDhPY2BgYGAQCZn5n8G0gSQM1kOuZlRDsEiQhJE5E5af+L/n1F04BvEJuhCZ8+fPX6wYQxMhA9D5IJdgaCTGAJA3QHyHjAWYGvEZgI4xNJFqAMkugPFBfgfxyQ4DmAGgsADxQVEqPe0KGOM1AB3DXADTTJIByM4n6AKyMIYACZiizATLzgCArym7xJYpewAAAABJRU5ErkJggg==" Reference="ccD7r_k8NkOXDJni3b0WrQ/MZAZNTERW0mQX8CRHIV-AQ" Selector="&lt;html app='chrome.exe' title='Booking.com*' /&gt;" Title="فندق الأحباب الكبرى الفندقية ٢, Mecca (updated prices 2027)" Url="https://www.booking.com/*" Version="V1">
+      <imageRef attrName="InformativeScreenshot" originalValue="f16d4a80c636efe09ab0694d779a098a.jpg" xmlns="">01204nNxmyECt7XjfdEYwzQ</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

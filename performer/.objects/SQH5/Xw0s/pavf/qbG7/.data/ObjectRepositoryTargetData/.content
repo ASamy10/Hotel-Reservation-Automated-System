@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="l1PnR6CPSkCLtxORfxL3_Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/searchresults.en-gb.html" DesignTimeRectangle="270, 398, 240, 36" DesignTimeScaleFactor="1" FullSelectorArgument="[string.Format(&quot;&lt;webctrl parentid='SearchResultsDesktop' tag='SPAN' innertext='Sort by: {0}' /&gt;&quot;, sortOption)]" Guid="272aff2b-58dc-4f8e-9586-9a0373f9b6ff" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com:*' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="480bbf6f542e1ad8e809280328bcf410.png" xmlns="">0J70x30YXjkGhyQMZ6s1c8Q</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="sortOption" />
+    </scg:List>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

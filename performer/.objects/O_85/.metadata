@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Booking.com Hotels in Istanbul. Book y",
+  "Type": "App",
+  "Id": "O_85cr2mJEyAqZsx46bOOw",
+  "Reference": "ccD7r_k8NkOXDJni3b0WrQ/O_85cr2mJEyAqZsx46bOOw",
+  "Created": "2026-12-31T23:31:05.3331846Z",
+  "Updated": "2026-12-31T23:31:05.3331846Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

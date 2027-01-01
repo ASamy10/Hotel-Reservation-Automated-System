@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="alZK31_cwkSH0boawU-OOQ" Reference="ccD7r_k8NkOXDJni3b0WrQ/Ma2aaUt8Mkm4Er8ayNzQzw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/searchresults.html" DesignTimeRectangle="274, 495, 580, 41" DesignTimeScaleFactor="2" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='searchbox-horizontal-destination-input' tag='INPUT' class='b915b8dc0b' /&gt;" Guid="b2259597-2048-45c5-a31f-785f983537a6" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com: Hotels in Cairo. Book your hotel now!' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="274, 467, 580, 28" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='LABEL' aaname='Enter destination' /&gt;" Guid="f0e3038b-4ec1-4473-8b67-b9897295afdd" ImageBase64="" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f2cd413be7cccc804b228ba9077d9252.png" xmlns="">0kb89XWpU9UWd_2sKlbBwBw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

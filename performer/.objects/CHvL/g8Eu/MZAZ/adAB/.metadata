@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Istanbul 2,830 propert…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "adABSDTunk2gD2oBH4aRZg",
+  "Reference": "ccD7r_k8NkOXDJni3b0WrQ/adABSDTunk2gD2oBH4aRZg",
+  "ParentRef": "ccD7r_k8NkOXDJni3b0WrQ/MZAZNTERW0mQX8CRHIV-AQ",
+  "Created": "2026-12-30T23:39:02.0426218Z",
+  "Updated": "2026-12-30T23:39:02.0426218Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

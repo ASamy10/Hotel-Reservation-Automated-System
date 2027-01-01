@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="TMVou9fxEEqyIaRtxVxwBQ" Reference="ccD7r_k8NkOXDJni3b0WrQ/JEW3VZUTE0Wh5nKf1KVG7A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/searchresults.en-gb.html" DesignTimeRectangle="741, 741, 422, 72" DesignTimeScaleFactor="2" FullSelectorArgument="&lt;webctrl parentid='SearchResultsDesktop' tag='SPAN' innertext='Sort by*' /&gt;" Guid="0e2c98fa-ae7b-46c1-be73-2da0f697eec4" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com: Hotels in Istanbul. Book your hotel now!' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="8302b079f4c53740cc5fec2084125f6c.png" xmlns="">0pMqYDThWn0-Rt3ixsFrjOQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

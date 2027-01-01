@@ -8,6 +8,19 @@
         "IsExpression": false
       },
       "Url": {
+        "Value": "in_searchURL",
+        "IsExpression": true
+      },
+      "Arguments": null,
+      "Version": null
+    },
+    {
+      "ApplicationType": "Chrome",
+      "ExecutablePath": {
+        "Value": "chrome.exe",
+        "IsExpression": false
+      },
+      "Url": {
         "Value": "https://www.booking.com",
         "IsExpression": false
       },

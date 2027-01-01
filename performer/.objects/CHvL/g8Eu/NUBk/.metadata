@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Booking.com Hotels in Cairo. Book your",
+  "Type": "Screen",
+  "Id": "NUBksNFJPkuOQ-DX0tb4Pw",
+  "Reference": "ccD7r_k8NkOXDJni3b0WrQ/NUBksNFJPkuOQ-DX0tb4Pw",
+  "ParentRef": "ccD7r_k8NkOXDJni3b0WrQ/g8EuECOtG063AnZi3XLsGg",
+  "Created": "2026-12-31T22:19:51.8582583Z",
+  "Updated": "2026-12-31T22:19:51.8582583Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

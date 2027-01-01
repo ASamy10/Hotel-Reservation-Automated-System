@@ -9,7 +9,13 @@
     "Framework/KillAllProcesses.xaml",
     "Framework/InitAllSettings.xaml",
     "Framework/InitAllApplications.xaml",
+    "Framework/ValidateRequest.xaml",
     "Framework/SearchHotel.xaml",
+    "Framework/SortResults.xaml",
+    "Framework/ExtractHotels.xaml",
+    "Framework/PickTopThree.xaml",
+    "Framework/GetHotelAddress.xaml",
+    "Framework/SaveShortlist.xaml",
     "Framework/TakeScreenshot.xaml",
     "Framework/RetryCurrentTransaction.xaml"
   ],

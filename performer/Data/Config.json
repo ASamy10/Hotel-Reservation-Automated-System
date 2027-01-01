@@ -1,10 +1,18 @@
 {
   "Settings": {
     "logF_BusinessProcessName": "Framework",
-    "Travellers_Requests":"Data\\TravellersRequests.xlsx",
+    "Travellers_Requests":"Data\\Input\\TravellersRequests.xlsx",
     "Orchestrator_Queue_Folder":"My Workspace",
     "Orchestrator_Queue_Name":"ReservationQueue",
-    "Booking_Link":"https://www.booking.com/"
+    "Booking_Link":"https://www.booking.com/",
+	 "SortOption_Cheapest": "Price (lowest first)",
+     "SortOption_Quality": "Property rating (high to low)",
+     "Output_Folder": "Output",
+     "TeamGmail":"team2rtu@gmail.com",
+     "EmailCredentialAsset": "TeamGmail",
+    "SmtpServer": "smtp.gmail.com",
+    "SmtpPort": 587,
+    "Password":"gyzodbolapyombox"
   },
   "Constants": {
     "MaxRetryNumber": 0,

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Booking.com Hotels in Mecca. Book your",
+  "Type": "Screen",
+  "Id": "MZAZNTERW0mQX8CRHIV-AQ",
+  "Reference": "ccD7r_k8NkOXDJni3b0WrQ/MZAZNTERW0mQX8CRHIV-AQ",
+  "ParentRef": "ccD7r_k8NkOXDJni3b0WrQ/g8EuECOtG063AnZi3XLsGg",
+  "Created": "2026-12-29T23:56:39.8724232Z",
+  "Updated": "2026-12-29T23:56:39.8724232Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

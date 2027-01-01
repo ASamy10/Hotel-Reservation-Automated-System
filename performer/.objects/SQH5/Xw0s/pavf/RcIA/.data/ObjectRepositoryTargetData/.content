@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rUCJRXv_lECWl2AWsqTK7g" Reference="ccD7r_k8NkOXDJni3b0WrQ/RcIAVg5Ni0yKS7tyJsIu3A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/searchresults.html" DesignTimeRectangle="266, 1092, 350, 37" DesignTimeScaleFactor="2" ElementType="Text" FuzzySelectorArgument="[string.Format(&quot;&lt;webctrl aaname='{0}' parentid='sorters-left-panel-options' tag='SPAN' type='' class='b99b6ef58f' check:innerText='{0}' /&gt;&quot;, sortOption)]" Guid="76e998e8-ac8e-4dda-8691-1b288405af11" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com: Hotels in Mecca. Book your hotel now!' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="202, 795, 118, 48" ElementType="Text" FullSelectorArgument="&lt;webctrl id='sorters-left-panel-heading' tag='SPAN' aaname='Sort by:' /&gt;" Guid="fb8ebf44-4393-4d6c-ac2e-68766b8fe150" ImageBase64="" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ca0f14f519390b750b9a43bff71551e7.png" xmlns="">0fGNG-Kh6nkSt1OspAzizVA</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="Property rating (high to low)" Name="sortOption" />
+    </scg:List>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

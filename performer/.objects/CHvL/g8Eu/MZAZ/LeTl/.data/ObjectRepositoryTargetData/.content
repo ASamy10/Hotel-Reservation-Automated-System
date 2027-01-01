@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eeZHGFyZ6ECGTwkg50M4Rg" Reference="ccD7r_k8NkOXDJni3b0WrQ/LeTlWMk6o02nBXQ4wzV0Zw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/hotel/eg/sunrise-makadi-boutique.html" DesignTimeRectangle="67, 1117, 439, 40" DesignTimeScaleFactor="2" FullSelectorArgument="&lt;webctrl parentid='wrap-hotelpage-top' tag='DIV' class='b99b6ef58f d82ad95755 a9fad2f758' /&gt;" Guid="7a0a217b-0d42-4700-8e02-871983076458" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="23, 1117, 40, 40" ElementType="Icon" FullSelectorArgument="&lt;webctrl parentid='map_trigger_header_pin' tag='svg' /&gt;" Guid="a100458f-fd90-478c-b96e-e9d27f6893bb" ImageBase64="" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bc2d454264cd2d8b6da1d429573e45f3.png" xmlns="">0zF7xrwiCM0WJkXHozuRYPQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

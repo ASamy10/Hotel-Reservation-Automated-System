@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_AKR8I0Tdkmi54-2vlyOtA" Reference="ccD7r_k8NkOXDJni3b0WrQ/hcD6dEZYIEidYM2-C579rw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.booking.com/searchresults.html?label=mkt123sc-f66ac885-bb51-4b79-ac60-14e7bcceae1a&amp;sid=9f78f5adbb33d2ffc0bd6af419eafd88&amp;aid=304142&amp;ss=Mecca&amp;efdco=1&amp;lang=en-us&amp;sb=1&amp;src_elem=sb&amp;dest_id=-3096949&amp;dest_type=city&amp;ac_position=0&amp;ac_click_type=b&amp;ac_langcode=xu&amp;ac_suggestion_list_length=5&amp;search_selected=true&amp;search_pageview_id=8da65ee621d24f768991b234f60947c2&amp;checkin=2027-01-04&amp;checkout=2027-01-10&amp;group_adults=6&amp;no_rooms=2&amp;group_children=0&amp;order=price" ContentHash="Nm1y8rdKtEal8fDwJr-_lA" DesignTimeRectangle="1517, 171, 1223, 9578" DesignTimeScaleFactor="1.5" FullSelectorArgument="&lt;webctrl aria-role='list' tag='DIV' /&gt;" Guid="02e2242d-8423-4909-82b7-db5c7d134143" Reference="ccD7r_k8NkOXDJni3b0WrQ/hcD6dEZYIEidYM2-C579rw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com: Hotels in Mecca. Book your hotel now!' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a770cc0d40983c0cc0dc272e0f07855c.png" xmlns="">0iuMZKTz2dEacR039eu07eQ</imageRef>
+    </TargetAnchorable>
+    <p:InArgument x:TypeArguments="x:String" x:Key="ExtractDataSettings" xml:space="preserve">&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Name'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column2' Name='Url'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;true&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='ReviewText'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+	&lt;Column xsi:type='DataColumn' ReferenceName='Column3' Name='PriceText'&gt;
+		&lt;IsValidName&gt;true&lt;/IsValidName&gt;
+		&lt;ValidationErrorMessage /&gt;
+		&lt;IsExtra&gt;false&lt;/IsExtra&gt;
+		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;
+		&lt;Format xsi:type='TextColumnFormat' /&gt;
+	&lt;/Column&gt;
+&lt;/Table&gt;</p:InArgument>
+    <x:Null x:Key="NextLinkTarget" />
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

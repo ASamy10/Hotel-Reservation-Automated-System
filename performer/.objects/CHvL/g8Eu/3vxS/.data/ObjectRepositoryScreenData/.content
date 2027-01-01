@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="_ChypmC5LUW1VGRXS82rNA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-13, -13, 2586, 1530" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAHYcAAB2HAY/l8WUAAACJSURBVDhPY2BgYGAQCZn5n8G0gSQM1kOuZlRDsEiQhJE5E5af+L/n1F04BvEJuhCZ8+fPX6wYQxMhA9D5IJdgaCTGAJA3QHyHjAWYGvEZgI4xNJFqAMkugPFBfgfxyQ4DmAGgsADxQVEqPe0KGOM1AB3DXADTTJIByM4n6AKyMIYACZiizATLzgCArym7xJYpewAAAABJRU5ErkJggg==" Selector="&lt;html app='chrome.exe' title='Booking.com: Hotels in Cairo. Book your hotel now!' /&gt;" Title="Booking.com: Hotels in Cairo. Book your hotel now!" Url="https://www.booking.com/searchresults.html?ss=Cairo&amp;ssne=Cairo&amp;ssne_untouched=Cairo&amp;label=mkt123sc-f2861c40-6a27-4fab-8a47-c49899abfb82&amp;sid=703d05bff6b27b2d74817da739ebe1f8&amp;aid=304142&amp;lang=en-us&amp;sb=1&amp;src_elem=sb&amp;src=index&amp;dest_id=-290692&amp;dest_type=city&amp;checkin=2027-01-14&amp;checkout=2027-01-17&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0" Version="V1">
+      <imageRef attrName="InformativeScreenshot" originalValue="b253b3b2f649c571bd627877fb3cd70e.jpg" xmlns="">0Dycmw5fTSUmbHHAxTk465Q</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>
